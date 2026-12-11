@@ -31,9 +31,9 @@
       "falhando_desde": null
     },
     "sgs/dolar": {
-      "ok": true,
-      "erro": null,
-      "falhando_desde": null
+      "ok": false,
+      "erro": "BLOQUEADO: HTTP 403: '<!doctype html>\\n<html lang=\"en\">\\n\\n<head>\\n\\t<meta charset=\"utf-8\">\\n\\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\n\\n\\t<link href=\"https://www.bcb.gov.br/svr_css/bootstrap.min.css\" r'",
+      "falhando_desde": "2026-12-11T16:16:42-03:00"
     },
     "imea/soja_primavera": {
       "ok": true,
