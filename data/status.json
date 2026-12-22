@@ -32,7 +32,7 @@
     },
     "sgs/dolar": {
       "ok": false,
-      "erro": "FalhaColeta: HTTP 304: ''",
+      "erro": "FalhaColeta: HTTP 503: '<html>\\r\\n  <head>\\r\\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\\r\\n\\r\\n    <style type=\"text/css\">\\r\\n      body {\\r\\n        font-family: \"Helvetica Neue\", Helvetica, Arial, sans-s'",
       "falhando_desde": "2026-12-22T10:16:42-03:00"
     },
     "imea/soja_primavera": {
